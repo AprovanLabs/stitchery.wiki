@@ -1,5 +1,26 @@
 {
   "schema_version": "2.0",
-  "initiatives": {},
-  "branches": {}
+  "initiatives": {
+    "utdk-doc-augmentation": {
+      "intent": "Add a two-phase docs augmentation pipeline for generated UTDK packages with cached source loading, prompt-driven doc generation, and safer README/package metadata updates.",
+      "owner": "unknown",
+      "signals": [],
+      "created_at": "2026-04-07T03:34:01.070034+00:00"
+    }
+  },
+  "branches": {
+    "feat/docs-foundation": {
+      "intent": "Establish shared docs cache paths, manifest/version contracts, and OpenAPI hash/staleness primitives for the UTDK docs pipeline foundation.",
+      "modules": [
+        "bundler/provider",
+        "bundler/docs/manifest",
+        "bundler/docs/types",
+        "bundler/docs/hash"
+      ],
+      "owner": "unknown",
+      "created_at": "2026-04-07T03:36:01.332386+00:00",
+      "worktree_path": "/Users/jsampson/Documents/JacobSampson/registry-feat-docs-foundation",
+      "initiative": "utdk-doc-augmentation"
+    }
+  }
 }

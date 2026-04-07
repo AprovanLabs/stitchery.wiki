@@ -1,3 +1,8 @@
 {
-  "project_name": "stitchery"
+  "project_name": "utdk",
+  "auto_worktrees": {
+    "initiatives": false,
+    "lightweight": false,
+    "parallel_features": true
+  }
 }
